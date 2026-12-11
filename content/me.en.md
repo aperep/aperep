@@ -3,23 +3,30 @@ topics = [
 ]
 date = "2016-12-07T20:28:41+03:00"
 title = "Alexander Perepechko"
-description = ""
+description = "Mathematician, teacher, former editor of the Kvantik magazine"
 draft = false
 tags = [
 ]
 
 +++
 
-Hi! I'm Alexander — a mathematician, passionate about algebraic geometry and
-intelligent computing.
-[CV](/CV.pdf)
+I'm Alexander Perepechko, a mathematician working in algebraic geometry.
+I'm interested in puzzles, recreational programming, and how the world works.
 
-<!---
-My research information is available here:
-<http://www.researchgate.net/profile/Alexander_Perepechko>
+![Alexander Perepechko](/avatar.jpg)
 
-Yours, Alexander.
--->
+### What I do
+
+- **Research**: I study automorphism groups of affine varieties — their topology, structure, and actions.
+- **[Teaching](/teach)**: I teach linear and advanced algebra at [HSE University](https://www.hse.ru/staff/aperep). I have also taught seminars at [MIPT](https://old.mipt.ru/education/chairs/dm/staff/perepechko-aleksandr-yurevich.php) and occasional courses at Moscow State University and Innopolis University.
+- **Recreational mathematics**: I was an editor of the magazine for curious schoolchildren [Kvantik](https://kvantik.com/) and have authored [several mathematical olympiad problems](https://problems.ru/view_by_author.php?author=476).
+- **Home DevOps**: ...
+
+My [email](mailto:a@perep.ru) and [CV](/CV.pdf).
+
+<!-- TODO (friendly personal page, see ROADMAP.md): add a few personal touches
+     in the spirit of tom7.org — favorite books and problems, a "random fact
+     about me", and what I'm currently enthusiastically tinkering with. -->
 
 
 ![Alexander Perepechko](/avatar.jpg)
@@ -153,11 +160,6 @@ Also participated in conferences (not an exhaustive list):
 
 
 
-
-
-
-
-
 {{< collapse Scholarships>}}
 - 2008: Moscow Government Scholarship
 - 2012: Russian Government Scholarship
@@ -182,7 +184,6 @@ Also participated in conferences (not an exhaustive list):
 {{< collapse >}}
 
 {{< /collapse >}}
-
 
 
 
