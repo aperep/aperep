@@ -22,7 +22,7 @@ I'm interested in puzzles, recreational programming, and how the world works.
 - **Recreational mathematics**: I was an editor of the magazine for curious schoolchildren [Kvantik](https://kvantik.com/) and have authored [several mathematical olympiad problems](https://problems.ru/view_by_author.php?author=476).
 - **Home DevOps**: ...
 
-My [email](mailto:a@perep.ru) and [CV](/CV.pdf).
+My [email](mailto:a@perep.ru) and (outdated) [CV](/CV.pdf).
 
 <!-- TODO (friendly personal page, see ROADMAP.md): add a few personal touches
      in the spirit of tom7.org — favorite books and problems, a "random fact
@@ -32,7 +32,7 @@ My [email](mailto:a@perep.ru) and [CV](/CV.pdf).
 ![Alexander Perepechko](/avatar.jpg)
 
 
-# Curriculum Vitae
+# Curriculum Vitae (2020)
 
 ## General info
 
