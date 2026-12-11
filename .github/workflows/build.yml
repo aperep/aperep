@@ -1,23 +1,26 @@
-name: Build
-
-# Validates that the site builds cleanly with the pinned Hugo version.
-# Build-only (no deploy), so it is safe alongside any existing hosting.
+name: Build and deploy to GitHub Pages
 
 on:
   push:
-    branches: [master, main]
+    branches: [master]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.163.3   # keep in sync with .tool-versions
+      HUGO_VERSION: 0.163.3 # keep in sync with .tool-versions
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Initialise theme submodule
         run: git submodule update --init themes/coder
@@ -30,3 +33,28 @@ jobs:
 
       - name: Build
         run: hugo --gc --minify
+
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
