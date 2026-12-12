@@ -14,5 +14,5 @@ topics = [
 
 (Under construction)
 
-- [Courses I previously taught at MIPT.](/mipt)
-- [Reading list for the ind-groups seminar (2016).](/ind)
+- [Courses I previously taught at MIPT.](/teach/mipt/)
+- [Reading list for the ind-groups seminar (2016).](/teach/ind/)
