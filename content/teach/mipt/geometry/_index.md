@@ -51,4 +51,4 @@ aliases=["mipt-geom", "teaching/mipt-geom", "/mipt/geometry/"]
 ## Архив 
 
 - [Страница семинара 2018 года](2018).
-- [Объявление о семинаре 2017 года](/teach/mipt/geometry/2018/poster-2017.pdf).
+- [Объявление о семинаре 2017 года](2018/poster-2017.pdf).
