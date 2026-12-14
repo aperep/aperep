@@ -26,3 +26,4 @@ topics = [
 - [Лекция 6 -- мои плагины II](/teach/ai-msu-2026/06-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F.pdf)
 - [Лекция 8 -- подагенты](/teach/ai-msu-2026/08-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F.pdf)
 
+В курсе было погружение в Lean от Павла Соколова - [конспект](Lean-summary.pdf) и [репозиторий упражнений](https://github.com/TurtlePU/AiLeanMM).
