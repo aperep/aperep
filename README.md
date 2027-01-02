@@ -5,7 +5,7 @@
 
 ## Требования
 
-- **Hugo extended**, версия ≥ `0.163.3` (зафиксирована в [`.tool-versions`](.tool-versions)).
+- **Hugo extended**, версия ≥ `0.163.3` (для mise зафиксирована в [`mise.toml`](mise.toml)).
 - Тема `coder` подключена как git-подмодуль.
 
 ## Сборка и запуск

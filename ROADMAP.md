@@ -66,7 +66,7 @@
 ## 🛠️ Техника (best practices для Hugo)
 
 - [x] Перевести `baseURL` на **https** (`hugo.yaml`).
-- [x] Зафиксировать версию Hugo (`.tool-versions`: `hugo extended_0.163.3`).
+- [x] Зафиксировать версию Hugo (`mise.toml`: `hugo-extended = "0.163.3"`).
 - [x] CI на GitHub Actions: сборка сайта на каждый push/PR
   (`.github/workflows/build.yml`). Осталось: проверка битых ссылок и автодеплой.
 - [x] Рендеринг формул KaTeX (`params.math: true`).

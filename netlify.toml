@@ -1,7 +1,7 @@
 # Netlify build configuration.
 # Pin the Hugo version here so it is version-controlled and overrides any
 # HUGO_VERSION set in the Netlify UI (netlify.toml takes precedence over UI
-# environment variables). Keep this in sync with .tool-versions.
+# environment variables). Keep this in sync with mise.toml.
 
 [build]
   command = "hugo --gc --minify"
